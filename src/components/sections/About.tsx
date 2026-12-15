@@ -1,4 +1,4 @@
-import { GraduationCap, Briefcase, Award } from 'lucide-react';
+import { Briefcase, Award } from 'lucide-react';
 
 export default function About() {
   const vitaPoints = [

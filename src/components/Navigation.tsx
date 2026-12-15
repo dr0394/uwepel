@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 
 interface NavigationProps {
@@ -8,6 +9,8 @@ interface NavigationProps {
 export default function Navigation({ onContactClick }: NavigationProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { pathname } = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -18,6 +21,11 @@ export default function Navigation({ onContactClick }: NavigationProps) {
   }, []);
 
   const scrollToSection = (id: string) => {
+    setIsMobileMenuOpen(false);
+    if (pathname !== '/') {
+      navigate(id === 'hero' ? '/' : `/#${id}`);
+      return;
+    }
     const element = document.getElementById(id);
     if (element) {
       const offset = 80;
@@ -28,7 +36,6 @@ export default function Navigation({ onContactClick }: NavigationProps) {
         behavior: 'smooth'
       });
     }
-    setIsMobileMenuOpen(false);
   };
 
   const navItems = [
@@ -65,6 +72,12 @@ export default function Navigation({ onContactClick }: NavigationProps) {
                 {item.label}
               </button>
             ))}
+            <Link
+              to="/blog"
+              className={`${pathname.startsWith('/blog') ? 'text-primary-400' : 'text-dark-200'} hover:text-primary-400 transition-colors text-sm font-medium`}
+            >
+              Blog
+            </Link>
             <button
               onClick={onContactClick}
               className="bg-primary-500 hover:bg-primary-600 text-dark-950 px-6 py-2.5 rounded-full font-semibold transition-all hover:shadow-lg hover:shadow-primary-500/30"
@@ -96,6 +109,13 @@ export default function Navigation({ onContactClick }: NavigationProps) {
                 {item.label}
               </button>
             ))}
+            <Link
+              to="/blog"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="block w-full text-left text-dark-200 hover:text-primary-400 transition-colors text-base font-medium py-2"
+            >
+              Blog
+            </Link>
             <button
               onClick={() => {
                 onContactClick();

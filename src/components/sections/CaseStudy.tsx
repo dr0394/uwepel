@@ -1,4 +1,4 @@
-import { FileText, ArrowRight, CheckCircle } from 'lucide-react';
+import { FileText, ArrowRight } from 'lucide-react';
 
 export default function CaseStudy() {
   return (

@@ -26,7 +26,7 @@ export default function Datenschutz({ onBack }: DatenschutzProps) {
             <h2 className="text-2xl font-bold text-dark-950 mb-4">1. Verantwortlicher</h2>
             <div className="text-dark-800 leading-relaxed">
               <p className="mb-2 font-semibold">Rechtsanwalt Uwe Pel</p>
-              <p>Friesensstraße 100</p>
+              <p>Friesenstraße 100</p>
               <p>46149 Oberhausen</p>
               <p className="mt-2">Weiterer Kanzleisitz:</p>
               <p>Hangen-Weißheimer Straße 2–4</p>
