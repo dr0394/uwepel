@@ -68,10 +68,10 @@ E-Mail: ${formData.email}`;
     const emailSubject = encodeURIComponent('Mandatsanfrage KanzleiPel');
     const emailBody = encodeURIComponent(message);
 
-    window.open(`https://wa.me/49000000000?text=${whatsappMessage}`, '_blank');
+    window.open(`https://wa.me/491776501811?text=${whatsappMessage}`, '_blank');
 
     setTimeout(() => {
-      window.location.href = `mailto:kontakt@kanzleipel.de?subject=${emailSubject}&body=${emailBody}`;
+      window.location.href = `mailto:Uwe.pel@kanzleipel.de?subject=${emailSubject}&body=${emailBody}`;
     }, 1000);
 
     onClose();

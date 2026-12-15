@@ -115,24 +115,6 @@ export default function Impressum({ onBack }: ImpressumProps) {
             </div>
           </section>
 
-          <section className="mb-8">
-            <h2 className="text-2xl font-bold text-dark-950 mb-4">EU-Streitschlichtung</h2>
-            <div className="text-dark-800">
-              <p className="mb-4">
-                Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:{' '}
-                <a
-                  href="https://ec.europa.eu/consumers/odr/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary-600 hover:text-primary-700 underline"
-                >
-                  https://ec.europa.eu/consumers/odr/
-                </a>
-              </p>
-              <p>Unsere E-Mail-Adresse finden Sie oben im Impressum.</p>
-            </div>
-          </section>
-
           <section>
             <h2 className="text-2xl font-bold text-dark-950 mb-4">Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
             <div className="text-dark-800">
