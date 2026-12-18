@@ -1,4 +1,5 @@
 import { Phone, Mail, MapPin, MessageCircle } from 'lucide-react';
+import ConsentMap from '../ConsentMap';
 
 interface ContactProps {
   onContactFormClick: () => void;
@@ -95,17 +96,7 @@ export default function Contact({ onContactFormClick }: ContactProps) {
 
           <div>
             <div className="bg-white border border-primary-200 rounded-lg overflow-hidden h-full min-h-[300px] sm:min-h-[400px] lg:min-h-[500px]">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2481.682946!2d6.8537!3d51.4852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47b8c16b8b8b8b8b%3A0x0!2zRnJpZXNlbnN0cmHDn2UgMTAwLCA0NjE0OSBPYmVyaGF1c2VuLCBHZXJtYW55!5e0!3m2!1sde!2sde!4v1234567890"
-                width="100%"
-                height="100%"
-                style={{ border: 0, minHeight: '300px' }}
-                className="sm:min-h-[400px] lg:min-h-[500px]"
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="KanzleiPel Standort"
-              />
+              <ConsentMap />
             </div>
             <div className="mt-4 bg-primary-100 border-l-4 border-primary-500 rounded-lg p-3 sm:p-4">
               <p className="text-dark-900 text-xs sm:text-sm">

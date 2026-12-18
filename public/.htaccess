@@ -1,0 +1,12 @@
+# Clean URLs for the React SPA: /steuerrecht-oberhausen -> steuerrecht-oberhausen.html
+DirectorySlash Off
+RewriteEngine On
+RewriteBase /
+
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+
+RewriteRule ^ index.html [L]

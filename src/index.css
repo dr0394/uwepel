@@ -23,3 +23,12 @@
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   }
 }
+
+/* Content pages & blog only (not the homepage): long German compounds
+   such as "Fördermittelrückforderungen" must wrap on phones */
+@layer components {
+  .wrap-long-words :is(h1, h2, h3) {
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+}
